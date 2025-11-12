@@ -1,0 +1,241 @@
+{
+  "schema": {
+    "olist_sellers_dataset": {
+      "seller_id": {
+        "datatype": "object",
+        "description": "Identifier column 'seller_id'"
+      },
+      "seller_zip_code_prefix": {
+        "datatype": "int64",
+        "description": "Column 'seller_zip_code_prefix' of type int64"
+      },
+      "seller_city": {
+        "datatype": "object",
+        "description": "Column 'seller_city' of type object"
+      },
+      "seller_state": {
+        "datatype": "object",
+        "description": "Column 'seller_state' of type object"
+      }
+    },
+    "product_category_name_translation": {
+      "product_category_name": {
+        "datatype": "object",
+        "description": "Column 'product_category_name' of type object"
+      },
+      "product_category_name_english": {
+        "datatype": "object",
+        "description": "Column 'product_category_name_english' of type object"
+      }
+    },
+    "olist_orders_dataset": {
+      "order_id": {
+        "datatype": "object",
+        "description": "Identifier column 'order_id'"
+      },
+      "customer_id": {
+        "datatype": "object",
+        "description": "Identifier column 'customer_id'"
+      },
+      "order_status": {
+        "datatype": "object",
+        "description": "Column 'order_status' of type object"
+      },
+      "order_purchase_timestamp": {
+        "datatype": "object",
+        "description": "Date/time column 'order_purchase_timestamp'"
+      },
+      "order_approved_at": {
+        "datatype": "object",
+        "description": "Column 'order_approved_at' of type object"
+      },
+      "order_delivered_carrier_date": {
+        "datatype": "object",
+        "description": "Date/time column 'order_delivered_carrier_date'"
+      },
+      "order_delivered_customer_date": {
+        "datatype": "object",
+        "description": "Date/time column 'order_delivered_customer_date'"
+      },
+      "order_estimated_delivery_date": {
+        "datatype": "object",
+        "description": "Date/time column 'order_estimated_delivery_date'"
+      }
+    },
+    "olist_order_items_dataset": {
+      "order_id": {
+        "datatype": "object",
+        "description": "Identifier column 'order_id'"
+      },
+      "order_item_id": {
+        "datatype": "int64",
+        "description": "Identifier column 'order_item_id'"
+      },
+      "product_id": {
+        "datatype": "object",
+        "description": "Identifier column 'product_id'"
+      },
+      "seller_id": {
+        "datatype": "object",
+        "description": "Identifier column 'seller_id'"
+      },
+      "shipping_limit_date": {
+        "datatype": "object",
+        "description": "Date/time column 'shipping_limit_date'"
+      },
+      "price": {
+        "datatype": "float64",
+        "description": "Monetary/numeric column 'price'"
+      },
+      "freight_value": {
+        "datatype": "float64",
+        "description": "Monetary/numeric column 'freight_value'"
+      }
+    },
+    "olist_customers_dataset": {
+      "customer_id": {
+        "datatype": "object",
+        "description": "Identifier column 'customer_id'"
+      },
+      "customer_unique_id": {
+        "datatype": "object",
+        "description": "Identifier column 'customer_unique_id'"
+      },
+      "customer_zip_code_prefix": {
+        "datatype": "int64",
+        "description": "Column 'customer_zip_code_prefix' of type int64"
+      },
+      "customer_city": {
+        "datatype": "object",
+        "description": "Column 'customer_city' of type object"
+      },
+      "customer_state": {
+        "datatype": "object",
+        "description": "Column 'customer_state' of type object"
+      }
+    },
+    "olist_geolocation_dataset": {
+      "geolocation_zip_code_prefix": {
+        "datatype": "int64",
+        "description": "Column 'geolocation_zip_code_prefix' of type int64"
+      },
+      "geolocation_lat": {
+        "datatype": "float64",
+        "description": "Column 'geolocation_lat' of type float64"
+      },
+      "geolocation_lng": {
+        "datatype": "float64",
+        "description": "Column 'geolocation_lng' of type float64"
+      },
+      "geolocation_city": {
+        "datatype": "object",
+        "description": "Column 'geolocation_city' of type object"
+      },
+      "geolocation_state": {
+        "datatype": "object",
+        "description": "Column 'geolocation_state' of type object"
+      }
+    },
+    "olist_order_payments_dataset": {
+      "order_id": {
+        "datatype": "object",
+        "description": "Identifier column 'order_id'"
+      },
+      "payment_sequential": {
+        "datatype": "int64",
+        "description": "Column 'payment_sequential' of type int64"
+      },
+      "payment_type": {
+        "datatype": "object",
+        "description": "Column 'payment_type' of type object"
+      },
+      "payment_installments": {
+        "datatype": "int64",
+        "description": "Column 'payment_installments' of type int64"
+      },
+      "payment_value": {
+        "datatype": "float64",
+        "description": "Monetary/numeric column 'payment_value'"
+      }
+    },
+    "olist_order_reviews_dataset": {
+      "review_id": {
+        "datatype": "object",
+        "description": "Identifier column 'review_id'"
+      },
+      "order_id": {
+        "datatype": "object",
+        "description": "Identifier column 'order_id'"
+      },
+      "review_score": {
+        "datatype": "int64",
+        "description": "Review/comment text column 'review_score'"
+      },
+      "review_comment_title": {
+        "datatype": "object",
+        "description": "Review/comment text column 'review_comment_title'"
+      },
+      "review_comment_message": {
+        "datatype": "object",
+        "description": "Review/comment text column 'review_comment_message'"
+      },
+      "review_creation_date": {
+        "datatype": "object",
+        "description": "Date/time column 'review_creation_date'"
+      },
+      "review_answer_timestamp": {
+        "datatype": "object",
+        "description": "Date/time column 'review_answer_timestamp'"
+      }
+    },
+    "olist_products_dataset": {
+      "product_id": {
+        "datatype": "object",
+        "description": "Identifier column 'product_id'"
+      },
+      "product_category_name": {
+        "datatype": "object",
+        "description": "Column 'product_category_name' of type object"
+      },
+      "product_name_lenght": {
+        "datatype": "int64",
+        "description": "Column 'product_name_lenght' of type int64"
+      },
+      "product_description_lenght": {
+        "datatype": "int64",
+        "description": "Column 'product_description_lenght' of type int64"
+      },
+      "product_photos_qty": {
+        "datatype": "int64",
+        "description": "Column 'product_photos_qty' of type int64"
+      },
+      "product_weight_g": {
+        "datatype": "int64",
+        "description": "Column 'product_weight_g' of type int64"
+      },
+      "product_length_cm": {
+        "datatype": "int64",
+        "description": "Column 'product_length_cm' of type int64"
+      },
+      "product_height_cm": {
+        "datatype": "int64",
+        "description": "Column 'product_height_cm' of type int64"
+      },
+      "product_width_cm": {
+        "datatype": "int64",
+        "description": "Identifier column 'product_width_cm'"
+      }
+    }
+  },
+  "texts": [
+    "Table: olist_sellers_dataset. Columns: seller_id (object): Identifier column 'seller_id'; seller_zip_code_prefix (int64): Column 'seller_zip_code_prefix' of type int64; seller_city (object): Column 'seller_city' of type object; seller_state (object): Column 'seller_state' of type object",
+    "Table: product_category_name_translation. Columns: product_category_name (object): Column 'product_category_name' of type object; product_category_name_english (object): Column 'product_category_name_english' of type object",
+    "Table: olist_orders_dataset. Columns: order_id (object): Identifier column 'order_id'; customer_id (object): Identifier column 'customer_id'; order_status (object): Column 'order_status' of type object; order_purchase_timestamp (object): Date/time column 'order_purchase_timestamp'; order_approved_at (object): Column 'order_approved_at' of type object; order_delivered_carrier_date (object): Date/time column 'order_delivered_carrier_date'; order_delivered_customer_date (object): Date/time column 'order_delivered_customer_date'; order_estimated_delivery_date (object): Date/time column 'order_estimated_delivery_date'",
+    "Table: olist_order_items_dataset. Columns: order_id (object): Identifier column 'order_id'; order_item_id (int64): Identifier column 'order_item_id'; product_id (object): Identifier column 'product_id'; seller_id (object): Identifier column 'seller_id'; shipping_limit_date (object): Date/time column 'shipping_limit_date'; price (float64): Monetary/numeric column 'price'; freight_value (float64): Monetary/numeric column 'freight_value'",
+    "Table: olist_customers_dataset. Columns: customer_id (object): Identifier column 'customer_id'; customer_unique_id (object): Identifier column 'customer_unique_id'; customer_zip_code_prefix (int64): Column 'customer_zip_code_prefix' of type int64; customer_city (object): Column 'customer_city' of type object; customer_state (object): Column 'customer_state' of type object",
+    "Table: olist_geolocation_dataset. Columns: geolocation_zip_code_prefix (int64): Column 'geolocation_zip_code_prefix' of type int64; geolocation_lat (float64): Column 'geolocation_lat' of type float64; geolocation_lng (float64): Column 'geolocation_lng' of type float64; geolocation_city (object): Column 'geolocation_city' of type object; geolocation_state (object): Column 'geolocation_state' of type object",
+    "Table: olist_order_payments_dataset. Columns: order_id (object): Identifier column 'order_id'; payment_sequential (int64): Column 'payment_sequential' of type int64; payment_type (object): Column 'payment_type' of type object; payment_installments (int64): Column 'payment_installments' of type int64; payment_value (float64): Monetary/numeric column 'payment_value'",
+    "Table: olist_order_reviews_dataset. Columns: review_id (object): Identifier column 'review_id'; order_id (object): Identifier column 'order_id'; review_score (int64): Review/comment text column 'review_score'; review_comment_title (object): Review/comment text column 'review_comment_title'; review_comment_message (object): Review/comment text column 'review_comment_message'; review_creation_date (object): Date/time column 'review_creation_date'; review_answer_timestamp (object): Date/time column 'review_answer_timestamp'",
+    "Table: olist_products_dataset. Columns: product_id (object): Identifier column 'product_id'; product_category_name (object): Column 'product_category_name' of type object; product_name_lenght (int64): Column 'product_name_lenght' of type int64; product_description_lenght (int64): Column 'product_description_lenght' of type int64; product_photos_qty (int64): Column 'product_photos_qty' of type int64; product_weight_g (int64): Column 'product_weight_g' of type int64; product_length_cm (int64): Column 'product_length_cm' of type int64; product_height_cm (int64): Column 'product_height_cm' of type int64; product_width_cm (int64): Identifier column 'product_width_cm'"
+  ]
+}

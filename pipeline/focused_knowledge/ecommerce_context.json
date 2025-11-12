@@ -1,0 +1,22 @@
+{
+  "product_categories": {
+    "moveis_de_escritorio": "Office furniture like desks, chairs, and cabinets, mainly used by home offices and small businesses.",
+    "beleza_saude": "Beauty and health products — skincare, cosmetics, wellness items.",
+    "informatica_acessorios": "Computers and accessories such as keyboards, mice, cables, and headsets.",
+    "eletroportateis": "Small household appliances like blenders, toasters, and coffee machines.",
+    "brinquedos": "Toys and games for children — strong sales during holidays."
+  },
+  "freight_insights": [
+    "Freight_value is higher for heavier or fragile items like electronics and furniture.",
+    "Orders to northern Brazil cost more due to longer delivery routes and limited carriers."
+  ],
+  "delivery_patterns": [
+    "Most deliveries in Olist take 5–10 days depending on region and product.",
+    "São Paulo and Rio de Janeiro receive fastest deliveries due to nearby hubs."
+  ],
+  "market_trends": [
+    "Brazil’s e-commerce market has grown over 10% annually since 2023.",
+    "Electronics, beauty, and home goods remain the top-performing categories.",
+    "More small businesses are using Olist to reach national customers."
+  ]
+}

@@ -1,0 +1,39 @@
+
+# --- Environment files ---
+.env
+*.env
+.env.*
+
+# --- Python virtual environment ---
+venv/
+.venv/
+ENV/
+env/
+
+# --- Python cache and build files ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# --- OS / Editor files ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# --- Logs and temporary files ---
+*.log
+*.tmp
+*.bak
+*.out
+*.err
+
+# --- Streamlit cache (optional but good to ignore) ---
+.streamlit/
